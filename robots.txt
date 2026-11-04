@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ejrfyd7878-art.github.io/perfectcare-gimhae/sitemap.xml
